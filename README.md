@@ -2,7 +2,7 @@
 
 Personal portfolio of **Syed Mudaseer Quadri**, Product & UI/UX Designer (Hyderabad, IN).
 
-**Live site:** [syed-portfolio.com](syed-mudaseer-portfolio-js6m9vg34-syed-s-projects23.vercel.app)
+**Live site:** [syed-portfolio.com](https://syed-mudaseer-portfolio.vercel.app/)
 
 ![Theme](https://img.shields.io/badge/theme-sumi--e-111110?style=flat-square)
 ![Built with](https://img.shields.io/badge/built%20with-HTML%20%2B%20CSS%20%2B%20JS-b3272d?style=flat-square)
